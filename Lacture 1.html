@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>What Can JavaScript Do?</h2>
+
+<p id="demo">JavaScript can change HTML test me</p>
+
+<button type="button" onclick='document.getElementById("demo").innerHTML = "Hello JavaScript!"'>Click Me!</button>
+
+
+<p id="b1">test 2</p>
+<p id="b2">test 1</p>
+
+<button type="button" onclick="document.getElementById('b1').innerHTML='yes work'"  >Test Me</button>
+
+<button type="button" onclick="testme()">Click me!</button>
+<p id="dem"></p>
+
+<p id="de"></p>
+<script>
+   // Create an Array:
+   const cars = ["Saab", "Volvo", "BMW"];
+   
+   // Change an element:
+   cars[0] = "Toyota";
+   
+   // Add an element:
+   cars.push("Audi");
+   
+   // Display the Array:
+   document.getElementById("dem").innerHTML = cars; 
+</script>
+<script>
+   // Create an object:
+   const car = {type:"Fiat", model:"500", color:"white"};
+   
+   // Change a property:
+   car.color = "red";
+   
+   // Add a property:
+   car.owner = "Johnson";
+   
+   // Display the property:
+   document.getElementById("de").innerHTML = "Car owner is " + car.owner; 
+   </script>
+
+<script>
+   function testme(){
+      document.getElementById("b1").innerHTML="yes 1";
+      document.getElementById("b2").innerHTML="its working fine both of us";
+      alert("test alert");
+      console.log("console is working");
+   }
+</script>
+</body>
+</html>
